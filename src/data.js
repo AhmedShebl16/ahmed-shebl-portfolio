@@ -70,9 +70,14 @@ export const projects = [
     stack: ['Node.js', 'TypeScript', 'BullMQ', 'React 19', 'Bedrock'],
   },
   {
-    title: 'Cliniarc and Eg Physio', role: 'Solo developer', tag: 'CL',
-    text: 'Bilingual (English and Arabic RTL) clinic platforms: booking steppers, patient wallets, dental chart, payroll with commissions, double-booking protection and role-based admin.',
-    stack: ['Laravel', 'Filament', 'Tailwind', 'MySQL'],
+    title: 'Cliniarc', role: 'Solo developer', image: '/img/cliniarc.png', logo: true,
+    text: 'Bilingual (English and Arabic RTL) clinic management and online booking: branches, booking stepper, dental chart, patient wallets, payroll with commissions, double-booking protection and role-based admin.',
+    stack: ['Laravel 11', 'Filament', 'Tailwind', 'MySQL'],
+  },
+  {
+    title: 'Eg Physio', role: 'Solo developer', image: '/img/egphysio.png', logo: true,
+    text: 'A bilingual (Arabic RTL and English) physiotherapy clinic platform: marketing site, slot-based booking and a role-based admin panel.',
+    stack: ['Laravel 13', 'Filament 5', 'Livewire 4', 'Tailwind v4'],
   },
   {
     title: 'Tagrah marketplace', role: 'Full stack developer, Capital Agro', tag: 'TG',
