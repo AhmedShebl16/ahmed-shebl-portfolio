@@ -38,7 +38,7 @@ export const experience = [
     ],
   },
   {
-    company: 'Capital Agro', site: 'capitalagro.com', role: 'Full Stack Developer', period: 'Jun 2025 - Mar 2026', place: 'Cairo, Egypt', image: '/img/capitalagro.jpg', tag: 'CA',
+    company: 'Capital Agro', site: 'capitalagroholding.com', role: 'Full Stack Developer', period: 'Jun 2025 - Mar 2026', place: 'Cairo, Egypt', image: '/img/capitalagro.jpg', tag: 'CA',
     points: [
       'Built Tagrah, a B2B/B2C marketplace on Laravel and React with local LLMs (Ollama) for market insights.',
       'Integrated Shopbran ERP, Paymob payments and Foodics POS. Built a recommendation system for a bookstore.',

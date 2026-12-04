@@ -48,7 +48,7 @@ export default function App() {
               </div>
               <figure>
                 <img src={e.image} alt={`${e.company} website`} loading="lazy" />
-                <figcaption>{e.site}</figcaption>
+                <figcaption><a href={`https://${e.site}`} target="_blank" rel="noreferrer">{e.site} ↗</a></figcaption>
               </figure>
             </article>
           ))}
