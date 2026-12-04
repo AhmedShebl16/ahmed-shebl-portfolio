@@ -68,7 +68,7 @@ export default function App() {
                   {p.href && <a className="ulink" href={p.href} target="_blank" rel="noreferrer">{p.href.replace('https://', '')} ↗</a>}
                 </div>
                 {p.image
-                  ? <figure><img src={p.image} alt={p.title} loading="lazy" /></figure>
+                  ? <figure className={p.logo ? 'logo' : undefined}><img src={p.image} alt={p.title} loading="lazy" /></figure>
                   : <div className="noimg"><span>Private / internal project</span></div>}
               </article>
             ))}

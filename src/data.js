@@ -6,7 +6,7 @@ export const links = {
 
 export const stats = [
   ['3+', 'years shipping production software'],
-  ['6', 'companies and teams'],
+  ['5', 'companies and teams'],
   ['2', 'languages, EN and AR, in most products'],
   ['AI', 'agents and LLMs in live systems'],
 ]
@@ -35,13 +35,6 @@ export const experience = [
     points: [
       'Built a full-stack tourism booking system with Django and Next.js.',
       'Architected the backend of Omarine, a booking app for maritime trips and boat rentals.',
-    ],
-  },
-  {
-    company: 'Fayek Agency', site: 'fayekagency.com', role: 'Full Stack Developer (Part-Time)', period: 'Jan 2026 - Aug 2026', place: 'Cairo (Remote)', image: '/img/fayek.jpg', tag: 'FA',
-    points: [
-      'Built Jungle Tours CRM for tourism operations.',
-      'Engineered Wasla, a multi-tenant SaaS platform where independent businesses launch their own storefronts.',
     ],
   },
   {
@@ -87,9 +80,29 @@ export const projects = [
     stack: ['Laravel', 'React', 'Ollama', 'Paymob'],
   },
   {
-    title: 'ChatBridge, Mixtape, GE Movies', role: 'Personal and graduation projects', tag: 'OS',
-    text: 'A WhatsApp HTTP gateway, a local YouTube-playlist-to-MP3 tool with clean cancellation, and an AI movie chatbot using ChromaDB vector search.',
-    stack: ['Node.js', 'FastAPI', 'ChromaDB', 'Django'],
+    title: 'Jungle Tours CRM', role: 'Freelance developer', image: '/img/junglecrm.jpg', logo: true,
+    text: 'A CRM for a Red Sea tourism company: bookings, payments, transport, hotel contracts and accounting in one place.',
+    stack: ['Laravel 11', 'Blade', 'Tailwind', 'MySQL'],
+  },
+  {
+    title: 'Wasla', role: 'Freelance developer', image: '/img/wasla.png', logo: true,
+    text: 'A multi-tenant e-commerce SaaS where independent businesses launch their own themed storefronts, with an Orchid admin, online payments and cash on delivery, coupons and Bosta shipping.',
+    stack: ['Laravel 11', 'Orchid', 'Blade', 'MySQL'],
+  },
+  {
+    title: 'ChatBridge', role: 'Developer, Shena Agency', image: '/img/chatbridge.jpg',
+    text: 'A WhatsApp API gateway sold as SaaS. A customer links a number by QR code, gets an API key, then sends and receives messages over REST and webhooks.',
+    stack: ['Node.js', 'Baileys', 'BullMQ', 'Redis', 'React'],
+  },
+  {
+    title: 'Mixtape', role: 'Personal project', image: '/img/mixtape.png', logo: true,
+    text: 'A local tool that turns a YouTube playlist into a folder of 320 kbps MP3s, with a plain HTML interface and clean cancellation.',
+    stack: ['Python', 'FastAPI', 'yt-dlp', 'HTML'],
+  },
+  {
+    title: 'GE Movies', role: 'Graduation project', image: '/img/gemovies.png', logo: true,
+    text: 'An AI movie chatbot using ChromaDB vector search, with a Django backend, accounts and viewing statistics.',
+    stack: ['Django', 'ChromaDB', 'Python'],
   },
 ]
 

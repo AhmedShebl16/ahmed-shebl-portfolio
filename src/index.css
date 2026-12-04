@@ -73,3 +73,5 @@ footer{padding-top:50px;padding-bottom:40px;font-family:'JetBrains Mono',monospa
  .top nav{gap:12px;font-size:.66rem}.about{gap:8px}
 }
 .room .live{margin-top:44px;max-width:900px}.room .live img{aspect-ratio:auto;border:0;box-shadow:12px 12px 0 rgba(0,0,0,.28)}.room .live figcaption{color:#b9c6ff}
+
+.proj figure.logo{background:#fff;display:flex;align-items:center;justify-content:center;padding:28px;border:1px solid rgba(16,20,43,.25)}.proj figure.logo img{width:auto;max-width:100%;max-height:240px;aspect-ratio:auto;object-fit:contain;border:0;box-shadow:none}
