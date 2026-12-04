@@ -1,5 +1,7 @@
 export const links = {
   email: 'amfshipl16@gmail.com',
+  phone: '+201060558591',
+  phoneText: '+20 106 055 8591',
   linkedin: 'https://www.linkedin.com/in/ahmed-shebl-803496257',
   github: 'https://github.com/AhmedShebl16',
 }

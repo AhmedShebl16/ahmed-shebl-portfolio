@@ -76,3 +76,5 @@ footer{padding-top:50px;padding-bottom:40px;font-family:'JetBrains Mono',monospa
 
 .proj figure.logo{background:#fff;display:flex;align-items:center;justify-content:center;padding:28px;border:1px solid rgba(16,20,43,.25)}.proj figure.logo img{width:auto;max-width:100%;max-height:240px;aspect-ratio:auto;object-fit:contain;border:0;box-shadow:none}
 .job figcaption a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+
+.mail.phone{display:block;margin-top:10px;font-size:clamp(1.1rem,2.4vw,1.8rem)}

@@ -103,6 +103,7 @@ export default function App() {
           <p className="label">05 / Contact</p>
           <h2>Have something to build?</h2>
           <a className="mail" href={`mailto:${links.email}`}>{links.email}</a>
+          <a className="mail phone" href={`tel:${links.phone}`}>{links.phoneText}</a>
           <p className="elsewhere"><a href={links.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={links.github} target="_blank" rel="noreferrer">GitHub ↗</a></p>
         </section>
       </main>
