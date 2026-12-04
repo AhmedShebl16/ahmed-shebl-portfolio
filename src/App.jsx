@@ -65,7 +65,7 @@ export default function App() {
                   <p className="label">My role / {p.role}</p>
                   <p>{p.text}</p>
                   <p className="stack">{p.stack.join('  ·  ')}</p>
-                  {p.href && <a className="ulink" href={p.href} target="_blank" rel="noreferrer">{p.href.replace('https://', '')} ↗</a>}
+                  {p.href && <a className="ulink" href={p.href} target="_blank" rel="noreferrer">{p.live ? 'Visit live' : p.href.replace('https://', '')} ↗</a>}
                 </div>
                 {p.image
                   ? <figure className={p.logo ? 'logo' : undefined}><img src={p.image} alt={p.title} loading="lazy" /></figure>

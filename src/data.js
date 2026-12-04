@@ -85,6 +85,31 @@ export const projects = [
     stack: ['Laravel', 'React', 'Ollama', 'Paymob'],
   },
   {
+    title: 'Fanshy Eats', role: 'Full stack developer, Capital Agro', image: '/img/fanshyeats.jpg', href: 'https://www.fanshyeats.com', live: true,
+    text: 'Online ordering site for the Fanshy sandwich restaurants, in Arabic and English. Delivery or branch pickup, delivery zones and Paymob payments, with Foodics sync for products, combos and branches.',
+    stack: ['Laravel', 'Foodics API', 'Paymob'],
+  },
+  {
+    title: 'Osta Rosto', role: 'Full stack developer, Capital Agro', image: '/img/ostarosto.jpg', href: 'https://ostarosto.com', live: true,
+    text: 'Online ordering site for the Osta Rosto restaurants: menu, combos, delivery or branch pickup, checkout and payments, branches, careers and an admin panel, synced with Foodics.',
+    stack: ['Laravel', 'Foodics API', 'Paymob'],
+  },
+  {
+    title: 'Fanshy CRM', role: 'Full stack developer, Capital Agro', image: '/img/fanshycrm.png', logo: true,
+    text: 'Internal system for the Fanshy restaurants, fed by Foodics: customers, orders, menu, tickets and inquiries, surveys and loyal-customer reports, with roles and permissions.',
+    stack: ['Laravel 12', 'Blade', 'Tailwind', 'Foodics API'],
+  },
+  {
+    title: 'HR system', role: 'Full stack developer, Capital Agro',
+    text: 'Internal HR system: attendance and check-ins, shifts and rosters, leave, mission and work-permit requests, evaluations and KPIs, salary settings and documents, with roles and permissions.',
+    stack: ['Laravel', 'Blade', 'MySQL'],
+  },
+  {
+    title: 'IT asset management', role: 'Full stack developer, Capital Agro', image: '/img/itsystem.png', logo: true,
+    text: 'Arabic RTL system for the IT asset lifecycle: registry, assignment and handover, maintenance, printable QR labels, reports with Excel and PDF export, audit log, and employee sync from the HR system.',
+    stack: ['Laravel 12', 'Bootstrap 5 RTL', 'Spatie permissions'],
+  },
+  {
     title: 'Jungle Tours CRM', role: 'Freelance developer', image: '/img/junglecrm.jpg', logo: true,
     text: 'A CRM for a Red Sea tourism company: bookings, payments, transport, hotel contracts and accounting in one place.',
     stack: ['Laravel 11', 'Blade', 'Tailwind', 'MySQL'],
