@@ -82,7 +82,7 @@ export const projects = [
     stack: ['Laravel 13', 'Filament 5', 'Livewire 4', 'Tailwind v4'],
   },
   {
-    title: 'Naseej (Cairo Class)', role: 'Developer, Shena Agency', image: '/img/naseej.jpg', logo: true,
+    title: 'Naseej (Cairo Class)', role: 'Developer', image: '/img/naseej.jpg', logo: true,
     text: 'A desktop ERP and POS for clothing factories and tailoring shops, built for the Cairo Class fashion store: role-based access, raw-material and product inventory, daily barcode generation with thermal printing, barcode scanning, sales, branches and reports. Works offline and online with Firebase sync.',
     stack: ['Electron', 'JavaScript', 'Firebase Firestore', 'Bootstrap 5'],
   },
@@ -140,6 +140,11 @@ export const projects = [
     title: 'GE Movies', role: 'Graduation project', image: '/img/gemovies.png', logo: true,
     text: 'An AI movie chatbot using ChromaDB vector search, with a Django backend, accounts and viewing statistics.',
     stack: ['Django', 'ChromaDB', 'Python'],
+  },
+  {
+    title: 'EasyOrders Skills', role: 'Author, open source (MIT)', image: '/img/easyorders.jpg', tall: true, href: 'https://github.com/AhmedShebl16/easyorders-skills', linkLabel: 'View on GitHub',
+    text: 'An open-source Agent Skill that teaches AI assistants such as Claude Code how to build and run a store on EasyOrders, the Egyptian store builder for cash-on-delivery sellers. It condenses 57 official tutorial videos into 10 reference guides, with Arabic UI labels next to English explanations. Unofficial community project.',
+    stack: ['Claude Code', 'SKILL.md', 'AI agents', 'Markdown'],
   },
 ]
 
