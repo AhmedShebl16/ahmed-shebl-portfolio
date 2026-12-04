@@ -1,123 +1,112 @@
-import { useState } from 'react'
-import { Mail, ArrowUpRight, Sparkles, Upload, Wand2, ShoppingBag, Menu, X } from 'lucide-react'
 import { links, stats, experience, projects, skills } from './data.js'
 
-const nav = [['About', '#about'], ['Experience', '#experience'], ['Projects', '#projects'], ['Room Design', '#room'], ['Skills', '#skills'], ['Contact', '#contact']]
-
-function Visual({ image, tag, alt }) {
-  return image
-    ? <img className="visual" src={image} alt={alt} loading="lazy" />
-    : <div className="visual mono"><span>{tag}</span></div>
-}
-
-const GH=()=> <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.35.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
-const LI=()=> <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.74 2.63 4.74 6.05v5.9h-4v-5.23c0-1.25-.02-2.85-1.74-2.85-1.74 0-2 1.36-2 2.76v5.32h-4z"/></svg>
+const pad = n => String(n + 1).padStart(2, '0')
 
 export default function App() {
-  const [open, setOpen] = useState(false)
   return (
     <>
-      <header className="nav">
-        <a href="#top" className="brand">AS<span>.</span></a>
-        <nav className={open ? 'open' : ''}>
-          {nav.map(([n, h]) => <a key={n} href={h} onClick={() => setOpen(false)}>{n}</a>)}
+      <header className="top">
+        <a href="#top" className="mark">A. Shebl</a>
+        <nav>
+          <a href="#work">Work</a><a href="#projects">Projects</a><a href="#room">Room</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
         </nav>
-        <button className="burger" onClick={() => setOpen(!open)} aria-label="Menu">{open ? <X size={22} /> : <Menu size={22} />}</button>
       </header>
 
       <main id="top">
         <section className="hero">
-          <div className="hero-text">
-            <span className="pill"><i /> Open to full-time and remote roles</span>
-            <h1>Hi, I'm Ahmed Shebl.<br /><em>Full stack developer</em> building products that ship.</h1>
-            <p>I build scalable web apps, ERP and CRM systems, e-commerce platforms and AI agents with Laravel, Django, React and Node.js.</p>
-            <div className="cta">
-              <a className="btn primary" href="#projects">View my work <ArrowUpRight size={18} /></a>
-              <a className="btn" href={`mailto:${links.email}`}><Mail size={18} /> Get in touch</a>
-            </div>
+          <div className="hero-copy">
+            <p className="label">Full stack developer / Cairo, Egypt</p>
+            <h1>I build the <i>systems</i> behind online businesses.</h1>
+            <p className="intro">Orders, stock, bookings, payments, and lately the AI layer on top. Laravel, Django, React and Node.js, shipped end to end.</p>
+            <p className="avail"><span />Open to full-time and remote roles</p>
           </div>
-          <div className="hero-photo">
-            <div className="ring" />
+          <figure className="portrait">
             <img src="/img/ahmed.jpg" alt="Ahmed Shebl" />
-          </div>
+            <figcaption>Ahmed Shebl, 2026</figcaption>
+          </figure>
         </section>
 
-        <section className="stats">
+        <section className="facts">
           {stats.map(([n, t]) => <div key={t}><b>{n}</b><span>{t}</span></div>)}
         </section>
 
-        <section id="about" className="block">
-          <h2>About</h2>
-          <p className="lead">I am a full stack developer based in Cairo with a Computer Science degree from Arab Open University. I work across the stack: backend services, admin tools, storefronts and the AI layer on top. I like systems that run real businesses, like orders, stock, bookings and payments, and I care about getting the details right.</p>
+        <section className="about">
+          <p className="label">About</p>
+          <p className="big">Computer Science graduate of Arab Open University. I like software that runs a real business: the till, the stock count, the booking calendar. I take a feature from the database to the screen, and I care about the boring details that keep it working.</p>
         </section>
 
-        <section id="experience" className="block">
-          <h2>Experience</h2>
-          <div className="timeline">
-            {experience.map(e => (
-              <article className="card job" key={e.company + e.period}>
-                <Visual image={e.image} tag={e.tag} alt={`${e.company} website`} />
-                <div>
-                  <div className="meta"><span>{e.period}</span><span>{e.place}</span></div>
-                  <h3>{e.role} <small>@ {e.company}</small></h3>
-                  <ul>{e.points.map(p => <li key={p}>{p}</li>)}</ul>
+        <section id="work">
+          <h2><span className="label">01</span> Work</h2>
+          {experience.map((e, i) => (
+            <article className="job" key={e.company + e.period}>
+              <div className="job-text">
+                <span className="idx">{pad(i)}</span>
+                <h3>{e.company}</h3>
+                <p className="role">{e.role}</p>
+                <p className="label">{e.period} / {e.place}</p>
+                <ul>{e.points.map(p => <li key={p}>{p}</li>)}</ul>
+              </div>
+              <figure>
+                <img src={e.image} alt={`${e.company} website`} loading="lazy" />
+                <figcaption>{e.site}</figcaption>
+              </figure>
+            </article>
+          ))}
+        </section>
+
+        <section id="projects">
+          <h2><span className="label">02</span> Projects, and what I did</h2>
+          <div className="plist">
+            {projects.map((p, i) => (
+              <article className="proj" key={p.title}>
+                <span className="idx">{pad(i)}</span>
+                <div className="pbody">
+                  <h3>{p.title}</h3>
+                  <p className="label">My role / {p.role}</p>
+                  <p>{p.text}</p>
+                  <p className="stack">{p.stack.join('  ·  ')}</p>
+                  {p.href && <a className="ulink" href={p.href} target="_blank" rel="noreferrer">{p.href.replace('https://', '')} ↗</a>}
                 </div>
+                {p.image
+                  ? <figure><img src={p.image} alt={p.title} loading="lazy" /></figure>
+                  : <div className="noimg"><span>Private / internal project</span></div>}
               </article>
             ))}
           </div>
         </section>
 
-        <section id="projects" className="block">
-          <h2>Projects and my role</h2>
-          <div className="grid">
-            {projects.map(p => (
-              <article className="card project" key={p.title}>
-                <Visual image={p.image} tag={p.tag} alt={p.title} />
-                <h3>{p.title}</h3>
-                <div className="role">My role: {p.role}</div>
-                <p>{p.text}</p>
-                <div className="chips">{p.stack.map(s => <span key={s}>{s}</span>)}</div>
-                {p.href && <a className="link" href={p.href} target="_blank" rel="noreferrer">Visit live <ArrowUpRight size={16} /></a>}
-              </article>
-            ))}
-          </div>
+        <section id="room" className="room">
+          <p className="label">03 / Featured build at Coccarohome</p>
+          <h2>Show in your room.<br />Design your room.</h2>
+          <p className="big">A customer uploads a photo of their room. The store shows that same room with the product placed in it, or suggests whole pieces that suit the space, before they buy.</p>
+          <figure className="live">
+            <img src="/img/room-live.jpg" alt="Show in your room button on a live Coccarohome product page" loading="lazy" />
+            <figcaption>Live on coccarohome.com: the "Show in your room" button on a cushion product page.</figcaption>
+          </figure>
+          <ol className="steps">
+            <li><b>Upload</b>Take a photo or pick one. The browser resizes it and strips location data. Sign in is a phone OTP.</li>
+            <li><b>Place</b>An image model puts the real product in the room at its real size. The decorator agent reads the room, searches products by vector and picks one per spot.</li>
+            <li><b>Buy or share</b>Add to cart, buy now, download or share. Swap a piece for an alternative and rate the result.</li>
+          </ol>
+          <p className="mine"><span className="label">My part</span>The Laravel CRM side (API, generation jobs, quotas, admin screen with usage and feedback), the WooCommerce plugin, and the Node.js / TypeScript decorator service: vision, pgvector search, product picks, catalogue sync.</p>
+          <p className="stack">Laravel 12  ·  WooCommerce plugin  ·  Node.js  ·  TypeScript  ·  pgvector  ·  AWS Bedrock  ·  GPT Image  ·  BullMQ</p>
         </section>
 
-        <section id="room" className="block room">
-          <div className="room-head">
-            <span className="pill"><Sparkles size={14} /> Featured build at Coccarohome</span>
-            <h2>Show in your room / Design your room</h2>
-            <p className="lead">A customer uploads a photo of their room. The store shows the same room with the product placed in it, or suggests whole pieces that suit the space, so they can see it before they buy.</p>
-          </div>
-          <div className="steps">
-            <div className="card step"><Upload /><h4>1. Upload</h4><p>Take a photo or pick one. The browser resizes it and strips location data. Customers sign in with a phone OTP.</p></div>
-            <div className="card step"><Wand2 /><h4>2. AI places it</h4><p>An image model puts the real product into the room at its real size. The decorator agent reads the room, finds fitting products by vector search and picks one per spot.</p></div>
-            <div className="card step"><ShoppingBag /><h4>3. Buy or share</h4><p>Add to cart, buy now, download or share the picture. Customers can swap a piece for an alternative and rate the result.</p></div>
-          </div>
-          <p className="room-note"><b>My part:</b> the Laravel CRM side (API, generation jobs, quotas, admin screen with usage and feedback) and the WooCommerce plugin; plus the Node.js and TypeScript decorator service (vision, pgvector search, product picks and a catalogue sync). Placement rules are set per product category.</p>
-          <div className="chips big">{['Laravel 12', 'WooCommerce plugin', 'Node.js', 'TypeScript', 'pgvector', 'AWS Bedrock', 'GPT Image', 'BullMQ'].map(s => <span key={s}>{s}</span>)}</div>
+        <section id="stack">
+          <h2><span className="label">04</span> Stack</h2>
+          <dl className="skills">
+            {Object.entries(skills).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v.join(', ')}</dd></div>)}
+          </dl>
         </section>
 
-        <section id="skills" className="block">
-          <h2>Skills</h2>
-          <div className="skills">
-            {Object.entries(skills).map(([k, v]) => (
-              <div className="card" key={k}><h4>{k}</h4><div className="chips">{v.map(s => <span key={s}>{s}</span>)}</div></div>
-            ))}
-          </div>
-        </section>
-
-        <section id="contact" className="block contact">
-          <h2>Let's work together</h2>
-          <p className="lead">Looking for a developer who can own a feature from database to UI? Send me a message.</p>
-          <div className="cta center">
-            <a className="btn primary" href={`mailto:${links.email}`}><Mail size={18} /> {links.email}</a>
-            <a className="btn" href={links.linkedin} target="_blank" rel="noreferrer"><LI /> LinkedIn</a>
-            <a className="btn" href={links.github} target="_blank" rel="noreferrer"><GH /> GitHub</a>
-          </div>
+        <section id="contact" className="contact">
+          <p className="label">05 / Contact</p>
+          <h2>Have something to build?</h2>
+          <a className="mail" href={`mailto:${links.email}`}>{links.email}</a>
+          <p className="elsewhere"><a href={links.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={links.github} target="_blank" rel="noreferrer">GitHub ↗</a></p>
         </section>
       </main>
-      <footer>© 2026 Ahmed Shebl. Built with React.</footer>
+      <footer>Ahmed Shebl, 2026. Set in Fraunces and Inter Tight.</footer>
     </>
   )
 }

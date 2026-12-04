@@ -5,7 +5,7 @@ export const links = {
 }
 
 export const stats = [
-  ['3+', 'years building production software'],
+  ['3+', 'years shipping production software'],
   ['6', 'companies and teams'],
   ['2', 'languages, EN and AR, in most products'],
   ['AI', 'agents and LLMs in live systems'],
@@ -13,7 +13,7 @@ export const stats = [
 
 export const experience = [
   {
-    company: 'Coccarohome', role: 'Full Stack Developer', period: 'Aug 2026 - Present', place: 'Cairo, Egypt',
+    company: 'Coccarohome', site: 'coccarohome.com', role: 'Full Stack Developer', period: 'Aug 2026 - Present', place: 'Cairo, Egypt',
     image: '/img/coccaro.jpg', tag: 'CH',
     points: [
       'Build and maintain the CRM that runs orders, products, stock, shipping, campaigns and loyalty for a WooCommerce home-goods store.',
@@ -22,7 +22,7 @@ export const experience = [
     ],
   },
   {
-    company: 'CASTUS Technologies', role: 'Full Stack Engineer', period: 'Sep 2023 - Present', place: 'Wilmington, DE (Remote)',
+    company: 'CASTUS Technologies', site: 'castus.ai', role: 'Full Stack Engineer', period: 'Sep 2023 - Present', place: 'Wilmington, DE (Remote)',
     image: '/img/castus.jpg', tag: 'CT',
     points: [
       'Built El Nino Coastal Watch: Django REST backend over 12 live ocean feeds and a React/TypeScript map for 8 California sites.',
@@ -31,28 +31,28 @@ export const experience = [
     ],
   },
   {
-    company: 'Orange Bay Hurghada', role: 'Full Stack Developer', period: 'Mar 2026 - Jul 2026', place: 'Hurghada (Remote)', tag: 'OB',
+    company: 'Orange Bay Hurghada', site: 'orangebayhurghada.com', role: 'Full Stack Developer', period: 'Mar 2026 - Jul 2026', place: 'Hurghada (Remote)', image: '/img/orangebay.jpg', tag: 'OB',
     points: [
       'Built a full-stack tourism booking system with Django and Next.js.',
       'Architected the backend of Omarine, a booking app for maritime trips and boat rentals.',
     ],
   },
   {
-    company: 'Fayek Agency', role: 'Full Stack Developer (Part-Time)', period: 'Jan 2026 - Aug 2026', place: 'Cairo (Remote)', tag: 'FA',
+    company: 'Fayek Agency', site: 'fayekagency.com', role: 'Full Stack Developer (Part-Time)', period: 'Jan 2026 - Aug 2026', place: 'Cairo (Remote)', image: '/img/fayek.jpg', tag: 'FA',
     points: [
       'Built Jungle Tours CRM for tourism operations.',
       'Engineered Wasla, a multi-tenant SaaS platform where independent businesses launch their own storefronts.',
     ],
   },
   {
-    company: 'Capital Agro', role: 'Full Stack Developer', period: 'Jun 2025 - Mar 2026', place: 'Cairo, Egypt', tag: 'CA',
+    company: 'Capital Agro', site: 'capitalagro.com', role: 'Full Stack Developer', period: 'Jun 2025 - Mar 2026', place: 'Cairo, Egypt', image: '/img/capitalagro.jpg', tag: 'CA',
     points: [
       'Built Tagrah, a B2B/B2C marketplace on Laravel and React with local LLMs (Ollama) for market insights.',
       'Integrated Shopbran ERP, Paymob payments and Foodics POS. Built a recommendation system for a bookstore.',
     ],
   },
   {
-    company: 'Novay AI', role: 'Backend Developer', period: 'Jan 2025 - Jul 2025', place: 'Saudi Arabia', tag: 'NA',
+    company: 'Novay AI', site: 'novayai.com', role: 'Backend Developer', period: 'Jan 2025 - Jul 2025', place: 'Saudi Arabia', image: '/img/novay.jpg', tag: 'NA',
     points: [
       'Built backend services on OpenAI and Anthropic APIs with PostgreSQL.',
       'Developed posting and analytics engines for five social networks and Celery queues on AWS.',
