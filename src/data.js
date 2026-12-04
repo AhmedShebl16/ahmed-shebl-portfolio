@@ -80,6 +80,11 @@ export const projects = [
     stack: ['Laravel 13', 'Filament 5', 'Livewire 4', 'Tailwind v4'],
   },
   {
+    title: 'Naseej (Cairo Class)', role: 'Developer, Shena Agency', image: '/img/naseej.jpg', logo: true,
+    text: 'A desktop ERP and POS for clothing factories and tailoring shops, built for the Cairo Class fashion store: role-based access, raw-material and product inventory, daily barcode generation with thermal printing, barcode scanning, sales, branches and reports. Works offline and online with Firebase sync.',
+    stack: ['Electron', 'JavaScript', 'Firebase Firestore', 'Bootstrap 5'],
+  },
+  {
     title: 'Tagrah marketplace', role: 'Full stack developer, Capital Agro', tag: 'TG',
     text: 'A B2B and B2C marketplace with local-LLM market insights, an ERP integration, Paymob payments and POS inventory sync.',
     stack: ['Laravel', 'React', 'Ollama', 'Paymob'],
