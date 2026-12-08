@@ -8,7 +8,7 @@ export default function App() {
       <header className="top">
         <a href="#top" className="mark">A. Shebl</a>
         <nav>
-          <a href="#work">Work</a><a href="#projects">Projects</a><a href="#room">Room</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
+          <a href="#work">Work</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
         </nav>
       </header>
 
@@ -73,34 +73,18 @@ export default function App() {
               </article>
             ))}
           </div>
-        </section>
-
-        <section id="room" className="room">
-          <p className="label">03 / Featured build at Coccarohome</p>
-          <h2>Show in your room.<br />Design your room.</h2>
-          <p className="big">A customer uploads a photo of their room. The store shows that same room with the product placed in it, or suggests whole pieces that suit the space, before they buy.</p>
-          <figure className="live">
-            <img src="/img/room-live.jpg" alt="Show in your room button on a live Coccarohome product page" loading="lazy" />
-            <figcaption>Live on coccarohome.com: the "Show in your room" button on a cushion product page.</figcaption>
-          </figure>
-          <ol className="steps">
-            <li><b>Upload</b>Take a photo or pick one. The browser resizes it and strips location data. Sign in is a phone OTP.</li>
-            <li><b>Place</b>An image model puts the real product in the room at its real size. The decorator agent reads the room, searches products by vector and picks one per spot.</li>
-            <li><b>Buy or share</b>Add to cart, buy now, download or share. Swap a piece for an alternative and rate the result.</li>
-          </ol>
-          <p className="mine"><span className="label">My part</span>The Laravel CRM side (API, generation jobs, quotas, admin screen with usage and feedback), the WooCommerce plugin, and the Node.js / TypeScript decorator service: vision, pgvector search, product picks, catalogue sync.</p>
-          <p className="stack">Laravel 12  ·  WooCommerce plugin  ·  Node.js  ·  TypeScript  ·  pgvector  ·  AWS Bedrock  ·  GPT Image  ·  BullMQ</p>
+          <p className="client-note">Also currently working with <a href="https://www.coccarohome.com" target="_blank" rel="noreferrer">Coccaro Home</a>, a home-goods store in Cairo.</p>
         </section>
 
         <section id="stack">
-          <h2><span className="label">04</span> Stack</h2>
+          <h2><span className="label">03</span> Stack</h2>
           <dl className="skills">
             {Object.entries(skills).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v.join(', ')}</dd></div>)}
           </dl>
         </section>
 
         <section id="contact" className="contact">
-          <p className="label">05 / Contact</p>
+          <p className="label">04 / Contact</p>
           <h2>Have something to build?</h2>
           <a className="mail" href={`mailto:${links.email}`}>{links.email}</a>
           <a className="mail phone" href={`tel:${links.phone}`}>{links.phoneText}</a>
