@@ -80,3 +80,4 @@ footer{padding-top:50px;padding-bottom:40px;font-family:'JetBrains Mono',monospa
 .mail.phone{display:block;margin-top:10px;font-size:clamp(1.1rem,2.4vw,1.8rem)}
 
 .proj figure.logo.tall{padding:0;background:#0b0f0c}.proj figure.logo.tall img{max-height:560px;width:auto}
+.client-note{margin-top:26px;font-size:.96rem;color:var(--mut)}.client-note a{color:var(--blue)}
