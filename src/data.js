@@ -62,21 +62,6 @@ export const projects = [
     stack: ['Django', 'React', 'TypeScript', 'MapLibre', 'AWS'],
   },
   {
-    title: 'Coccaro CRM and storefront', role: 'Full stack developer, Coccarohome', image: '/img/coccaro.jpg', href: 'https://www.coccarohome.com',
-    text: 'The CRM behind a home-goods store: orders, stock, shipping, loyalty, tills, analytics and AI tools, plus the WooCommerce plugins that power the storefront. I ship features end to end.',
-    stack: ['Laravel 12', 'Filament', 'Livewire', 'WooCommerce', 'Redis'],
-  },
-  {
-    title: 'Coccaro Studio', role: 'Developer, Coccarohome', image: '/img/studio.jpg', href: 'https://studio.coccarohome.com', live: true,
-    text: 'A portal for interior designers and architects. They upload a villa\'s renders, photos or a design PDF and get a reviewed, priced product list back, with credit plans, phone OTP sign-up, staff review and Paymob payments. Live at studio.coccarohome.com.',
-    stack: ['Laravel 12', 'Filament 3', 'MySQL', 'Redis', 'Docker', 'AWS'],
-  },
-  {
-    title: 'AI Sales Agent', role: 'Developer, Coccarohome', tag: 'AI',
-    text: 'LLM agents research hotels and businesses, score them and draft outreach that is sent only after a human approves. Includes Apollo lead sourcing under a credit ceiling and extensions that turn LinkedIn and Instagram pages into clean leads.',
-    stack: ['Node.js', 'TypeScript', 'BullMQ', 'React 19', 'Bedrock'],
-  },
-  {
     title: 'Cliniarc', role: 'Solo developer', image: '/img/cliniarc.png', logo: true,
     text: 'Bilingual (English and Arabic RTL) clinic management and online booking: branches, booking stepper, dental chart, patient wallets, payroll with commissions, double-booking protection and role-based admin.',
     stack: ['Laravel 11', 'Filament', 'Tailwind', 'MySQL'],
